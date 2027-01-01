@@ -9,4 +9,4 @@ Android-обёртка (WebView) вокруг веб-приложения «Ра
 - update.json — манифест OTA-обновлений (актуально: versionCode 13, versionName 5.0, APK в Releases)
 
 ## Важно
-app/release.jks — ключ подписи — закоммичен прямо в репозитории. Рекомендуется перенести его в GitHub Secrets и исключить из истории.
+Ключ подписи (release.jks) хранится в GitHub Actions секретах: SIGNING_KEYSTORE_BASE64, KEYSTORE_PASS, KEY_ALIAS, KEY_PASS. Файл из репозитория удалён. Для локальной release-сборки задай те же переменные окружения; в git-истории старый ключ остался — при желании его можно перегенерировать.
