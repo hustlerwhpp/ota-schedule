@@ -18,9 +18,9 @@ android {
     signingConfigs {
         create("release") {
             storeFile = file("release.jks")
-            storePassword = System.getenv("KEYSTORE_PASS") ?: "whpp2026release"
-            keyAlias = System.getenv("KEY_ALIAS") ?: "whpp-release"
-            keyPassword = System.getenv("KEY_PASS") ?: "whpp2026release"
+         storePassword = System.getenv("KEYSTORE_PASS") ?: error("Set KEYSTORE_PASS env")
+            keyAlias = System.getenv("KEY_ALIAS") ?: error("Set KEY_ALIAS env")
+            keyPassword = System.getenv("KEY_PASS") ?: error("Set KEY_PASS env")
         }
     }
 
